@@ -1,0 +1,26 @@
+body { padding-bottom: 30px; }
+.table-img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: inline-block;
+  vertical-align: middle;
+}
+.thumb-img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: inline-block;
+  vertical-align: middle;
+}
+.detail-img {
+  max-width: 400px;
+  max-height: 400px;
+  width: auto;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+.form-required::after { content: " *"; color: #d00; }
